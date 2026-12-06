@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
 <meta name="theme-color" content="#0F4C5C">
 <title>비급여 암 치료비 방어력 1분 테스트 · 현대홈쇼핑GA 김대민</title>
-<meta name="description" content="5가지만 고르면 내 암보험의 방어력 점수와 치료별 예상 부족분이 바로 나옵니다. 다빈치 로봇수술·표적면역항암제·중입자 방사선까지, 비급여 치료비를 내 보험으로 버틸 수 있는지 1분 만에 확인하세요.">
+<meta name="description" content="3가지만 고르면 내 암보험의 방어력 점수와 치료별 예상 부족분이 바로 나옵니다. 다빈치 로봇수술·표적면역항암제·중입자 방사선까지, 비급여 치료비를 내 보험으로 버틸 수 있는지 1분 만에 확인하세요.">
 <link rel="canonical" href="https://daemzero.github.io/insurance-check/cancer/">
 
 <!-- 파비콘 -->
@@ -15,9 +15,9 @@
 <!-- 카톡·문자·SNS 링크 미리보기 -->
 <meta property="og:site_name" content="현대홈쇼핑GA · 금융플래너 김대민">
 <meta property="og:title" content="비급여 암 치료비, 내 보험으로 버틸 수 있을까요?">
-<meta property="og:description" content="5가지만 고르면 1분 만에 방어력 점수와 치료별 예상 부족분이 나옵니다. 다빈치 로봇수술 · 표적면역항암제 · 중입자 방사선.">
+<meta property="og:description" content="3가지만 고르면 1분 만에 방어력 점수와 치료별 예상 부족분이 나옵니다. 다빈치 로봇수술 · 표적면역항암제 · 중입자 방사선.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://daemzero.github.io/insurance-check/cancer/?v=1">
+<meta property="og:url" content="https://daemzero.github.io/insurance-check/cancer/?v=2">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:image" content="https://daemzero.github.io/insurance-check/cancer/og-image.png">
 <meta property="og:image:secure_url" content="https://daemzero.github.io/insurance-check/cancer/og-image.png">
@@ -27,7 +27,7 @@
 <meta property="og:image:alt" content="비급여 암 치료비 방어력 1분 테스트 — 현대홈쇼핑GA · 금융플래너 김대민">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="비급여 암 치료비, 내 보험으로 버틸 수 있을까요?">
-<meta name="twitter:description" content="5가지만 고르면 1분 만에 방어력 점수와 치료별 예상 부족분이 나옵니다.">
+<meta name="twitter:description" content="3가지만 고르면 1분 만에 방어력 점수와 치료별 예상 부족분이 나옵니다.">
 <meta name="twitter:image" content="https://daemzero.github.io/insurance-check/cancer/og-image.png">
 
 <style>
@@ -313,8 +313,12 @@
   .nc-phone .ico{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;}
   .nc-phone .ico svg{width:17px;height:17px;stroke:#fff;fill:none;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;}
   .nc-line{margin-top:14px;padding-top:13px;border-top:1px dashed var(--line);}
-  .nc-line p{margin:0 0 7px;font-size:12px;line-height:1.65;color:var(--ink-2);letter-spacing:-.15px;}
+  .nc-line p{
+    display:grid;grid-template-columns:17px 1fr;column-gap:7px;align-items:start;
+    margin:0 0 7px;font-size:12px;line-height:1.65;color:var(--ink-2);letter-spacing:-.15px;
+  }
   .nc-line p:last-child{margin-bottom:0;}
+  .nc-line .ic{font-size:12px;line-height:1.65;text-align:center;}
 
   footer{margin-top:20px;padding:0 2px;font-size:11px;line-height:1.7;color:var(--muted);}
   footer b{color:var(--ink-2);}
@@ -408,9 +412,9 @@
   <header class="hero">
     <p class="eyebrow">2023년 국가암등록통계 · 2026년 치료비 기준</p>
     <h1>비급여 암 치료비,<br><em>내 보험으로</em> 버틸 수 있을까요?</h1>
-    <p class="hero-sub">5가지만 고르면 1분 만에 방어력 점수와 치료별 예상 부족분을 보여 드립니다.</p>
+    <p class="hero-sub">3가지만 고르면 1분 만에 방어력 점수와 치료별 예상 부족분을 보여 드립니다.</p>
     <div class="hero-facts">
-      <span>일반암 진단비</span><span>통합암</span><span>주요치료비</span><span>로봇수술비</span>
+      <span>일반암 진단비</span><span>암 주요치료비</span><span>치료별 예상 부족분</span>
     </div>
   </header>
 
@@ -422,7 +426,7 @@
         <h2>지금 보장에 가장 가까운 것을 골라 주세요</h2>
       </div>
       <div class="progress">
-        <div class="pt" id="progText">0 / 5</div>
+        <div class="pt" id="progText">0 / 3</div>
         <div class="track"><div class="fill" id="progFill"></div></div>
       </div>
     </div>
@@ -464,54 +468,24 @@
       </div>
     </div>
 
-    <div class="q" data-q="multi">
-      <div class="q-head">
-        <span class="qn">3</span>
-        <div>
-          <h3>통합암 <span style="font-weight:600;color:#7C7365;font-size:13px">(전이·재발 부위별 최대 5회 지급)</span></h3>
-          <p class="q-sub">원발암·전이암·재발암을 부위별로 나눠 반복 지급하는 담보입니다.</p>
-        </div>
-      </div>
-      <div class="chip-group" role="group" aria-label="통합암">
-        <button type="button" class="chip" data-q="multi" data-v="yes" aria-pressed="false">있음</button>
-        <button type="button" class="chip" data-q="multi" data-v="no" aria-pressed="false">없음</button>
-        <button type="button" class="chip unk" data-q="multi" data-v="unknown" aria-pressed="false">잘 모름</button>
-      </div>
-    </div>
-
     <div class="q" data-q="tx">
       <div class="q-head">
-        <span class="qn">4</span>
+        <span class="qn">3</span>
         <div>
           <h3>암 주요치료비 <span style="font-weight:600;color:#7C7365;font-size:13px">(비급여·전액본인부담 포함, 연 1회)</span></h3>
           <p class="q-sub">항암·방사선·표적·면역·양성자 치료 때 지급되는 담보입니다.</p>
         </div>
       </div>
       <div class="chip-group" role="group" aria-label="암 주요치료비">
-        <button type="button" class="chip" data-q="tx" data-v="full" aria-pressed="false">비급여 포함 있음</button>
-        <button type="button" class="chip" data-q="tx" data-v="basic" aria-pressed="false">급여만 또는 옛날 가입</button>
+        <button type="button" class="chip" data-q="tx" data-v="full" aria-pressed="false">급여&amp;비급여 상관없이</button>
+        <button type="button" class="chip" data-q="tx" data-v="noncovered" aria-pressed="false">비급여만</button>
         <button type="button" class="chip" data-q="tx" data-v="none" aria-pressed="false">없음</button>
         <button type="button" class="chip unk" data-q="tx" data-v="unknown" aria-pressed="false">잘 모름</button>
       </div>
     </div>
 
-    <div class="q" data-q="surgery">
-      <div class="q-head">
-        <span class="qn">5</span>
-        <div>
-          <h3>다빈치 로봇수술 등 암 수술비 특약</h3>
-          <p class="q-sub">암 수술을 받을 때 회당 지급되는 특약입니다.</p>
-        </div>
-      </div>
-      <div class="chip-group" role="group" aria-label="암 수술비 특약">
-        <button type="button" class="chip" data-q="surgery" data-v="yes" aria-pressed="false">있음</button>
-        <button type="button" class="chip" data-q="surgery" data-v="no" aria-pressed="false">없음</button>
-        <button type="button" class="chip unk" data-q="surgery" data-v="unknown" aria-pressed="false">잘 모름</button>
-      </div>
-    </div>
-
     <button type="button" class="btn btn-primary" id="calcBtn" disabled>내 암보험 점수 확인하기</button>
-    <p class="calc-hint" id="calcHint">5개를 모두 고르면 결과가 나옵니다.</p>
+    <p class="calc-hint" id="calcHint">3개를 모두 고르면 결과가 나옵니다.</p>
   </section>
 
   <!-- ============ STEP 2~ 결과 ============ -->
@@ -565,9 +539,9 @@
         <summary>계산 기준 보기</summary>
         <ul>
           <li>일반암 진단비: 고른 구간의 가운데 값 — 1,500 / 3,500 / 5,000만 원</li>
-          <li>통합암: 부위당 1,000만 원, 1회 지급으로 계산</li>
-          <li>주요치료비: 비급여 포함 2,000만 원 · 급여만 500만 원 (연 1회)</li>
-          <li>로봇수술 등 수술비 특약: 회당 500만 원</li>
+          <li>암 주요치료비: 수술 1회당 500만 원, 항암·방사선·표적·면역·양성자 치료는 연 1회 2,000만 원으로 계산</li>
+          <li>‘급여&amp;비급여 상관없이’: 비급여 치료 2,000만 원 + 급여 치료 500만 원</li>
+          <li>‘비급여만’: 비급여 치료 2,000만 원. 급여 치료는 산정특례 5%만 적용되고 일반 치료비 특약은 없는 것으로 계산</li>
           <li>병원비(본인부담): 급여 15만 · 로봇수술 1,500만 · 표적항암 9,000만 · 중입자 6,500만 원</li>
         </ul>
         <p>실제 지급액은 가입한 상품과 가입 시기에 따라 다릅니다. 증권을 확인하면 정확한 금액으로 다시 계산해 드립니다.</p>
@@ -587,10 +561,10 @@
 
     <section class="card">
       <p class="kicker">STEP 4 · 증권에서 확인할 것</p>
-      <h2>내 보험 3대 핵심 체크</h2>
-      <p class="lead">진단비 · 통합암 · 주요치료비. 이 세 가지만 보면 됩니다.</p>
+      <h2>내 보험 핵심 체크 2가지</h2>
+      <p class="lead">암 진단비와 암 주요치료비. 이 두 가지만 보면 됩니다.</p>
       <div class="checks" id="checkList"></div>
-      <p class="fine">로봇수술 특약은 '수술 1회당' 지급되는지, 재수술·전이 수술도 지급되는지까지 확인하세요.</p>
+      <p class="fine">주요치료비는 수술 1회당인지, 항암·방사선은 연 1회인지, 비급여(로봇수술·표적·면역·양성자·중입자)까지 되는지 확인하세요.</p>
     </section>
 
     <section class="card">
@@ -659,7 +633,7 @@
       </div>
     </div>
     <div class="nc-tags">
-      <span>30여 개 생·손보사 비교</span><span>정밀 보장분석</span><span>보험금 청구 케어</span>
+      <span>30여개 생·손보사 비교</span><span>정밀 보장분석</span><span>보험금 청구 케어</span>
     </div>
     <a class="nc-phone" href="tel:01055753205" aria-label="김대민에게 전화하기 010-5575-3205">
       <div>
@@ -671,9 +645,9 @@
       </span>
     </a>
     <div class="nc-line">
-      <p>💮어려운 보험 약관은 알기 쉽게 풀어드리고, 객관적인 비교분석으로 합리적인 기준을 제시하겠습니다.</p>
-      <p>💮과장된 권유 대신 투명한 기준과 정직한 설명으로 꼭 맞는 보장만을 안내하겠습니다.</p>
-      <p>💮예기치 못한 위기 앞에서도 소중한 일상이 무너지지 않도록 끝까지 곁을 지키겠습니다.</p>
+      <p><span class="ic" aria-hidden="true">💮</span><span>어려운 보험 약관은 알기 쉽게 풀어드리고, 객관적인 비교분석으로 합리적인 기준을 제시하겠습니다.</span></p>
+      <p><span class="ic" aria-hidden="true">💮</span><span>과장된 권유 대신 투명한 기준과 정직한 설명으로 꼭 맞는 보장만을 안내하겠습니다.</span></p>
+      <p><span class="ic" aria-hidden="true">💮</span><span>예기치 못한 위기 앞에서도 소중한 일상이 무너지지 않도록 끝까지 곁을 지키겠습니다.</span></p>
     </div>
   </section>
 
@@ -691,36 +665,26 @@
   "use strict";
 
   var $ = function(id){ return document.getElementById(id); };
-  var PAGE_URL = "https://daemzero.github.io/insurance-check/cancer/?v=1";
+  var PAGE_URL = "https://daemzero.github.io/insurance-check/cancer/?v=2";
   var SEND_URL = "https://formsubmit.co/ajax/3c7935155d1f7bb34b9ca963ae2c4df6";
 
   /* =========================================================
      입력 모델
      ========================================================= */
-  var S = {gender:null, age:null, dx:null, multi:null, tx:null, surgery:null};
+  var S = {gender:null, age:null, dx:null, tx:null};
 
   var DX = {
     none:    {p:0,  amt:0,    txt:"없음"},
-    a:       {p:12, amt:1500, txt:"1,000~2,000만 원"},
-    b:       {p:22, amt:3500, txt:"3,000~4,000만 원"},
-    c:       {p:30, amt:5000, txt:"5,000만 원 이상"},
+    a:       {p:15, amt:1500, txt:"1,000~2,000만 원"},
+    b:       {p:30, amt:3500, txt:"3,000~4,000만 원"},
+    c:       {p:45, amt:5000, txt:"5,000만 원 이상"},
     unknown: {p:0,  amt:0,    txt:"잘 모름"}
   };
   var TXS = {
-    full:    {p:30, amt:2000, txt:"비급여 포함 있음"},
-    basic:   {p:10, amt:500,  txt:"급여만 또는 옛날 가입"},
-    none:    {p:0,  amt:0,    txt:"없음"},
-    unknown: {p:0,  amt:0,    txt:"잘 모름"}
-  };
-  var YESNO = {
-    yes:     {p:20, amt:1000, txt:"있음"},
-    no:      {p:0,  amt:0,    txt:"없음"},
-    unknown: {p:0,  amt:0,    txt:"잘 모름"}
-  };
-  var SURG = {
-    yes:     {p:20, amt:500,  txt:"있음"},
-    no:      {p:0,  amt:0,    txt:"없음"},
-    unknown: {p:0,  amt:0,    txt:"잘 모름"}
+    full:       {p:55, amt:2000, gupyeo:500, surg:500, txt:"급여&비급여 상관없이"},
+    noncovered: {p:45, amt:2000, gupyeo:0,   surg:500, txt:"비급여만"},
+    none:       {p:0,  amt:0,    gupyeo:0,   surg:0,   txt:"없음"},
+    unknown:    {p:0,  amt:0,    gupyeo:0,   surg:0,   txt:"잘 모름"}
   };
 
   var GRADES = [
@@ -736,9 +700,9 @@
      선택 · 진행
      ========================================================= */
   function answeredCount(){
-    return (S.gender && S.age ? 1 : 0) + (S.dx ? 1 : 0) + (S.multi ? 1 : 0) + (S.tx ? 1 : 0) + (S.surgery ? 1 : 0);
+    return (S.gender && S.age ? 1 : 0) + (S.dx ? 1 : 0) + (S.tx ? 1 : 0);
   }
-  function isComplete(){ return answeredCount() === 5; }
+  function isComplete(){ return answeredCount() === 3; }
 
   function syncChips(key){
     var chips = document.querySelectorAll('.chip[data-q="' + key + '"]');
@@ -750,15 +714,15 @@
 
   function updateProgress(){
     var n = answeredCount();
-    $("progText").textContent = n + " / 5";
-    $("progFill").style.width = (n / 5 * 100) + "%";
+    $("progText").textContent = n + " / 3";
+    $("progFill").style.width = (n / 3 * 100) + "%";
     $("calcBtn").disabled = !isComplete();
-    if (n === 5){
+    if (n === 3){
       $("calcHint").textContent = "결과가 나왔습니다. 아래로 내려 확인하세요.";
     } else if (n === 0){
-      $("calcHint").textContent = "5개를 모두 고르면 결과가 나옵니다.";
+      $("calcHint").textContent = "3개를 모두 고르면 결과가 나옵니다.";
     } else {
-      $("calcHint").textContent = "5개 중 " + n + "개를 골랐습니다. " + (5 - n) + "개 더 고르면 결과가 나옵니다.";
+      $("calcHint").textContent = "3개 중 " + n + "개를 골랐습니다. " + (3 - n) + "개 더 고르면 결과가 나옵니다.";
     }
   }
 
@@ -797,19 +761,21 @@
 
   function buildScenarios(){
     var dx = DX[S.dx].amt;
-    var tx = TXS[S.tx].amt;
-    var surg = SURG[S.surgery].amt;
-    var multi = (S.multi === "yes") ? YESNO.yes.amt : 0;
+    var tx = TXS[S.tx];
+    var gupyeo = tx.gupyeo;   // 급여 치료 때 주요치료비 지급액
+    var special = tx.amt;    // 비급여 치료 때 주요치료비 지급액
+    var surg = tx.surg;      // 수술 1회당 지급액
 
     return [
       {no:"①", name:"급여 위주 일반 치료", range:"병원비 300만 원 · 산정특례 5% 적용",
-       cost:15, cover:dx + (tx > 0 ? 500 : 0), note:"항암·방사선 급여 치료"},
+       cost:15, cover:dx + gupyeo,
+       note:(S.tx === "noncovered") ? "산정특례 5%만 적용 · 일반 치료비 특약 없음" : "항암·방사선 급여 치료"},
       {no:"②", name:"다빈치 로봇수술", range:"비급여 700만~2,000만 원 · 1회",
        cost:1500, cover:dx + surg, note:"전립선·갑상선·부인과암"},
       {no:"③", name:"비급여 표적·면역항암제", range:"연 6,000만~1억 2,000만 원 · 1년",
-       cost:9000, cover:dx + tx + multi, note:"전이·재발 후 반복 치료"},
+       cost:9000, cover:dx + special, note:"전이·재발 후 반복 치료"},
       {no:"④", name:"중입자 방사선치료", range:"전액 비급여 5,000만~8,000만 원 · 1코스",
-       cost:6500, cover:dx + tx, note:"통원 시술이 많아 실손으로 부족"}
+       cost:6500, cover:dx + special, note:"통원 시술이 많아 실손으로 부족"}
     ].map(function(sc){
       sc.gap = Math.max(0, sc.cost - sc.cover);
       sc.ratio = Math.min(100, Math.round(sc.cover / sc.cost * 100));
@@ -824,8 +790,8 @@
   }
 
   function compute(){
-    var score = DX[S.dx].p + YESNO[S.multi].p + TXS[S.tx].p + SURG[S.surgery].p;
-    var unknown = [S.dx, S.multi, S.tx, S.surgery].filter(function(v){ return v === "unknown"; }).length;
+    var score = DX[S.dx].p + TXS[S.tx].p;
+    var unknown = [S.dx, S.tx].filter(function(v){ return v === "unknown"; }).length;
 
     state.score = score;
     state.unknown = unknown;
@@ -873,8 +839,8 @@
     }
 
     var worst = state.scenarios.slice().sort(function(a, b){ return b.gap - a.gap; })[0];
-    if (state.unknown >= 3){
-      $("verdict").innerHTML = "확인되지 않은 항목이 많아, 지금 점수는 <span style=\"color:#FFD98A\">최저치</span>로 계산했습니다.";
+    if (state.unknown >= 2){
+      $("verdict").innerHTML = "확인된 항목이 없어, 지금 점수는 <span style=\"color:#FFD98A\">최저치</span>로 계산했습니다.";
       $("verdictSub").textContent = "";
     } else {
       if (worst && worst.gap > 0){
@@ -963,15 +929,12 @@
   function renderChecks(){
     var dxPill = S.dx === "unknown" ? pill("unk", "미확인")
       : (S.dx === "none" ? pill("off", "없음") : pill("on", DX[S.dx].txt));
-    var multiPill = S.multi === "unknown" ? pill("unk", "미확인")
-      : (S.multi === "yes" ? pill("on", "있음") : pill("off", "없음"));
     var txPill = S.tx === "unknown" ? pill("unk", "미확인")
-      : (S.tx === "none" ? pill("off", "없음") : (S.tx === "full" ? pill("on", "비급여 포함") : pill("on", "급여만")));
+      : (S.tx === "none" ? pill("off", "없음") : (S.tx === "full" ? pill("on", "급여&비급여") : pill("on", "비급여만")));
 
     var rows = [
       {n:"01", t:"암 진단비", q:"유사암은 일반암의 20%로 설정되어 있나요?", d:"진단비는 치료하는 동안의 생활비·간병비를 맡습니다.", pill:dxPill},
-      {n:"02", t:"통합암 진단비", q:"7~30부위, 원발·전이·재발 모두 최대 5회까지 지급되나요?", d:"부위별로 나눠 반복 지급되는 담보입니다.", pill:multiPill},
-      {n:"03", t:"암 주요치료비", q:"수술 1회당, 항암·방사선·표적·면역·양성자방사선은 연 1회 — 비급여까지 되나요?", d:"표적·면역항암제처럼 비용이 큰 치료를 받쳐 줍니다.", pill:txPill}
+      {n:"02", t:"암 주요치료비", q:"수술 1회당, 항암·방사선·표적·면역·양성자방사선은 연 1회 — 비급여까지 되나요?", d:"표적·면역항암제처럼 비용이 큰 치료를 받쳐 줍니다.", pill:txPill}
     ];
 
     var html = "";
@@ -1092,9 +1055,7 @@
       "방어력 점수": state.score + "점 · " + state.grade.label + (state.unknown >= 2 ? " (미확인 빈틈 주의)" : ""),
       "성별 · 연령대": (S.gender === "male" ? "남성" : "여성") + " · " + (S.age === "2030" ? "20·30대" : S.age === "4050" ? "40·50대" : "60대 이상"),
       "일반암 진단비": DX[S.dx].txt,
-      "통합암": YESNO[S.multi].txt,
-      "주요치료비": TXS[S.tx].txt,
-      "로봇수술 특약": SURG[S.surgery].txt,
+      "암 주요치료비": TXS[S.tx].txt,
       "치료별 부족분": gapLines,
       "전송 시각": stamp,
       "유입 경로": PAGE_URL
