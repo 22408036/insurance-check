@@ -855,13 +855,18 @@
     }
 
     var worst = state.scenarios.slice().sort(function(a, b){ return b.gap - a.gap; })[0];
-    if (worst && worst.gap > 0){
-      $("verdict").innerHTML = "가장 큰 구멍은 <span style=\"color:#FFD98A\">" + worst.name + "</span>입니다. " +
-        won(worst.gap) + "이 따로 필요합니다.";
+    if (state.unknown >= 3){
+      $("verdict").innerHTML = "확인되지 않은 항목이 많아, 지금 점수는 <span style=\"color:#FFD98A\">최저치</span>로 계산했습니다.";
+      $("verdictSub").textContent = "증권을 확인하면 점수와 부족분이 크게 달라질 수 있습니다.";
     } else {
-      $("verdict").textContent = "네 가지 치료 시나리오 모두, 지금 보장으로 버틸 수 있습니다.";
+      if (worst && worst.gap > 0){
+        $("verdict").innerHTML = "가장 큰 구멍은 <span style=\"color:#FFD98A\">" + worst.name + "</span>입니다. " +
+          won(worst.gap) + "이 따로 필요합니다.";
+      } else {
+        $("verdict").textContent = "네 가지 치료 시나리오 모두, 지금 보장으로 버틸 수 있습니다.";
+      }
+      $("verdictSub").textContent = state.grade.line;
     }
-    $("verdictSub").textContent = state.grade.line;
 
     if (state.unknown > 0){
       $("unkNote").hidden = false;
